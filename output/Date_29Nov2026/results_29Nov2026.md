@@ -1,0 +1,6 @@
+- [American Aerospace Components : Your Trusted Acquisition Supplier](https://hardtofindaviationpartss320818.ampblogs.com/american-aerospace-components-your-trusted-acquisition-supplier-81088385)
+- [United States Aerospace Supplies: Your Dependable Acquisition Ally](https://defense-parts-supplier252431.blogocial.com/united-states-aerospace-supplies-your-dependable-acquisition-ally-80232042)
+- [...Analytics, to Go Public Through a Merger with NavSight Holdings...](https://www.businesswire.com/news/home/20210301005279/en/Spire-Global-Inc.-a-Leading-Global-Provider-of-Space-Based-Data-and-Analytics-to-Go-Public-Through-a-Merger-with-NavSight-Holdings-Inc.)
+- [Cerberus to Acquire Airbus US Space & Defense](https://www.europesays.com/netherlands/67777/)
+- [FTC Sues to Block Kroger and Albertsons Supermarket Merger](https://dailynewssignal.blogspot.com/2026/11/ftc-sues-to-block-kroger-and-albertsons.html)
+- [Thales-lumibird Deal: How The Acquisition Could Strengthen Europe's Defence Technology Capabilities](https://www.defencestar.in/defence-news/thales-lumibird-deal-how-the-acquisition-could-strengthen-europes-defence-technology-capabilities/13603/)
