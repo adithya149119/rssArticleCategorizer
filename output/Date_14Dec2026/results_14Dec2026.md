@@ -1,0 +1,6 @@
+- [J.F. Lehman & Company Completes Acquisition of BNL Industries](https://lifestyle.myeaglecountry.com/story/632193/j-f-lehman-company-completes-acquisition-of-bnl-industries/)
+- [IsraelUS military merger provisions dropped from US congressional bill](https://www.europesays.com/unitedstates/204348/)
+- [HEICO Corporation Announces Acquisition of Important High-Voltage Components Company](https://odessa.newsnetmedia.com/story/636486/heico-corporation-announces-acquisition-of-important-high-voltage-components-company/)
+- [Powell Max Strengthens Strategic Position in Remington Acquisition](https://www.marketminute.com/article/gnwcq-2026-12-14-powell-max-strengthens-strategic-position-in-remington-acquisition)
+- [Creative Micro Acquisition Adds to Vincir's Defense R&D](https://www.govconwire.com/articles/vincir-adds-sensors-augmented-reality-creative-micro-acquisition)
+- [...Nam Nha Trang Ward): Unity after merger, upholding the qualities of "Uncle Ho's...](https://www.vietnam.vn/en/chi-hoi-ccb-phuoc-thinh-phuong-nam-nha-trang-doan-ket-sau-sap-nhap-giu-vung-pham-chat-bo-doi-cu-ho)
