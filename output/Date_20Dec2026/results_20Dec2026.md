@@ -1,0 +1,8 @@
+- [...Roadzen, The Metals Company, T-REX Acquisition Corp. and SyncMeon Digital Media...](https://digitalmedianet.com/new-to-the-street-show-785-premieres-tonight-on-bloomberg-television-with-roadzen-the-metals-company-t-rex-acquisition-corp-and-syncmeon/)
+- [Albania signs deal to acquire U.S. HIMARS rocket systems under Foreign Military Sales program](https://www.byteseu.com/2601072/)
+- [...PerimeterX Unite in Market-Changing Merger to Safeguard Customers From Sophisticated Bot Attacks...](https://www.businesswire.com/news/home/20220727005383/en/HUMAN-and-PerimeterX-Unite-in-Market-Changing-Merger-to-Safeguard-Customers-From-Sophisticated-Bot-Attacks-Fraud-and-Account-Abuse)
+- [...public purchase offer by SMOT Acquisition GmbH to the shareholders of Steyr Motors AG Minimum...](https://pressreach.com/voluntary-public-purchase-offer-by-smot-acquisition-gmbh-to-the-shareholders-of-steyr-motors-ag-minimum-acceptance-threshold-reached)
+- [...Guided Munition (PGM) (2027) Acquisition Project of the Philippine...](http://www.phdefresource.com/2026/12/ord-pabac2-006-27-medium-multi-purpose.html)
+- [Clooney Backs Ruffalo on Paramount-Warner Merger | Hollywood Consolidation Debate (2026)](https://dunyaradyolari.com/article/clooney-backs-ruffalo-on-paramount-warner-merger-hollywood-consolidation-debate)
+- [Rocket Lab acquisition of Iridium with FCC approval](https://www.europesays.com/unitedstates/219520/)
+- [Senior Manager, Acquisition Sales - Walmart Global Tech](https://builtin.com/job/senior-manager-acquisition-sales/13804170)
