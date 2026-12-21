@@ -1,0 +1,8 @@
+- [Belrise Industries shares in focus on aerospace, defence foray after 895 crore Spanish acquisition](https://www.cnbctv18.com/market/belrise-industries-share-price-aerospace-defence-foray-spanish-acquisition-audeline-investments-margin-eps-impact-20057823.htm)
+- [Air T, Inc. Announces Closing of Regional Express Acquisition](https://singapuranow.com/acn-newswire/air-t-inc-announces-closing-of-regional-express-acquisition/)
+- [SpaceX, Tesla End Merger Talks Over Valuation](https://technosports.co.in/spacex-tesla-merger-talks-ended/)
+- [Rocket Lab closes Iridium Acquisition, and the FCC Moves Forward on Light Licensing](https://www.exterrajsc.com/p/rocket-lab-closes-iridium-acquisition)
+- [US Quantum Startup EigenQ Eyes 3 Billion Dollar Nasdaq Debut via SPAC Merger](https://www.wireisrael.com/news/eigenq-qombat-quantum-nasdaq-20)
+- [Helicopter Rotor Components Acquisition: Streamlining Your Supply](https://aviationpartsdistributor149718.fitnell.com/85480620/helicopter-rotor-components-acquisition-streamlining-your-supply)
+- [Perion Announces Next Steps in Merger with Affle](https://windpress.info/en/press-release/1341461/perion-announces-next-steps-in-merger-with-affle)
+- [Airplane Maintenance Contractor Part Number Components Acquisition in the America](https://obsolete-aircraft-parts-570033.onesmablog.com/airplane-maintenance-contractor-part-number-components-acquisition-in-the-america-85932824)
