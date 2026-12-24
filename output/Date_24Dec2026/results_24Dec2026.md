@@ -1,0 +1,6 @@
+- [Turkey Initiates S-400 Divestment to Clear Path for F-35 Jet Acquisition](https://www.wireisrael.com/news/turkey-s400-divestment-f35-24)
+- [Palo Alto Networks to Acquire Terra Security, Bringing Autonomous AI-Powered Penetration...](https://undercodenews.com/palo-alto-networks-to-acquire-terra-security-bringing-autonomous-ai-powered-penetration-testing-into-its-cybersecurity-platform-video/)
+- [Palo Alto Networks to Acquire Terra Security to Strengthen Defenses Against AI-Driven Cyber...](https://tsecurity.de/de/4539945/it-security-nachrichten/palo-alto-networks-to-acquire-terra-security-to-strengthen-defenses-against-ai-driven-cyber-threats/)
+- [...Demonstrate 18 GHz SOSA-Aligned RF Acquisition Platform at AOC...](https://www.everythingrf.com/news/details/23246-interface-concept-and-elma-electronic-demonstrate-18-ghz-sosa-aligned-rf-acquisition-platform-at-aoc-2026)
+- [7 Muscle-Bound Mercedes Benzes That Predate The AMG Acquisition](https://topcarnews.net/en/mercedes/7-muscle-bound-mercedes-benzes-that-predate-the-amg-acquisition-s106934.html)
+- [Boral Capital Acted as Underwriter to D. Boral Acquisition I Corp. (Nasdaq: DBCA) which Announced...](https://lifestyle.kotaradio.com/story/651049/d-boral-capital-acted-as-underwriter-to-d-boral-acquisition-i-corp-nasdaq-dbca-which-announced-its-definitive-business-combination-agreement-with-6k-inc/)
