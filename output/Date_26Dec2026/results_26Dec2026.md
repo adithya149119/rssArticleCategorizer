@@ -1,0 +1,6 @@
+- [Indonesia Rejects Russian S-400 Acquisition Plans](https://thecsrjournal.in/indonesia-rejects-plans-buy-russian-made-s-400-from-turkey)
+- [TransDigms Extant Aerospace Completes Acquisition of Woodward Product Lines](https://lifestyle.kotaradio.com/story/650828/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines/)
+- [After the 9-in-1 merger, the local territory of Taiwan has been reshuffled. New heads...](https://www.thetaiwantimes.com/en/world-view/r/21767-after-the-9-in-1-merger-the-local-territory-of)
+- [Talent Acquisition & Resourcing Coordinator in Maidenhead at Ultra Cyber Limited](https://talents.studysmarter.co.uk/companies/ultra-cyber-limited/maidenhead/talent-acquisition-resourcing-coordinator-66978524/)
+- [Data Acquisition System UL Cert Hazardous Location from Dataforth Corporation](https://www.globalspec.com/FeaturedProducts/Detail/Dataforth/Data_Acquisition_System_UL_Cert_Hazardous_Location/352242/0)
+- [...verification strategies are in acquisition](https://waaynk.com/uncategorized/116748/)
